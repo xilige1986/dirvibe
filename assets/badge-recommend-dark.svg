@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="48" viewBox="0 0 180 48" fill="none">
+  <!-- Background -->
+  <rect x="0.5" y="0.5" width="179" height="47" rx="8" fill="#1A1A2E" stroke="#3B3B5C"/>
+
+  <!-- Logo Circle -->
+  <circle cx="24" cy="24" r="16" fill="#6366F1"/>
+  <text x="24" y="28" text-anchor="middle" fill="white" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold">DV</text>
+  <path d="M26 21L28 24L32 18" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Divider -->
+  <line x1="48" y1="12" x2="48" y2="36" stroke="#3B3B5C" stroke-width="1"/>
+
+  <!-- FEATURED ON -->
+  <text x="56" y="20" fill="#A5B4FC" font-family="system-ui, -apple-system, sans-serif" font-size="8" font-weight="600" letter-spacing="0.05em">FEATURED ON</text>
+
+  <!-- dirvibe.com -->
+  <text x="56" y="34" fill="white" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700">dirvibe</text>
+  <text x="102" y="34" fill="#6366F1" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700">.com</text>
+
+  <!-- Star -->
+  <path d="M156 18L157.5 22H162L158.5 25L159.5 29.5L156 27L152.5 29.5L153.5 25L150 22H154.5L156 18Z" fill="#F97316"/>
+</svg>
